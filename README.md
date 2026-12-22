@@ -1,6 +1,6 @@
 # Marcelo Henrique
 
-Estudante de **Ciência de Dados na UFMG** (Belo Horizonte), em busca de estágio em ciência de dados, análise de dados ou áreas correlatas — remoto, híbrido ou presencial em BH.
+Estudante de **Ciência de Dados na UFMG**.
 
 Trabalho com **Python** (pandas, NumPy, scikit-learn), **SQL**, **Power BI** e **Excel**. Inglês avançado (Cambridge FCE, C1).
 
