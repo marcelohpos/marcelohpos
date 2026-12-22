@@ -2,7 +2,7 @@
 
 Estudante de **Ciência de Dados na UFMG**.
 
-Trabalho com **Python** (pandas, NumPy, scikit-learn), **SQL**, **Power BI** e **Excel**. Inglês avançado (Cambridge FCE, C1).
+Trabalho com **Python** (pandas, NumPy, scikit-learn), **SQL**, **Power BI** e **Excel**.
 
 ## Projetos em destaque
 
