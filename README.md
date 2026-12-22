@@ -12,9 +12,4 @@ Trabalho com **Python** (pandas, NumPy, scikit-learn), **SQL**, **Power BI** e *
 - **[Rede neural do zero para MNIST](https://github.com/marcelohpos/rede-neural-mnist)** — MLP implementado em NumPy puro, sem frameworks, **95,16% de acurácia** e estudo de hiperparâmetros
 - **[Ligue-4 com busca competitiva](https://github.com/marcelohpos/ligue4-busca-competitiva)** — agente com Minimax, poda alfa-beta (−86,9% de nós) e iterative deepening
 
-## Experiência
-
-- **Estagiário de Pesquisa — Family Office** (jun–dez/2026): pesquisa e triagem de empresas de tecnologia para investimento (IA, computação, quântica, biotecnologia) e filtragem de dados financeiros
-- **Trainee — EstatMG** (empresa júnior de estatística da UFMG, desde out/2025): projetos de consultoria estatística e análise de dados
-
 [LinkedIn](https://www.linkedin.com/in/marcelo-henrique-pereira-oliveira-e-silva-192204398)
